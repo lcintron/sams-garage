@@ -1248,3 +1248,4 @@
 {"at":"2026-11-26T16:54:04Z","id":"dsip:OSW27BZ01-NV001","event":"status","from":"open","to":"closed"}
 {"at":"2026-11-26T16:54:04Z","id":"sbirgov:13020","event":"status","from":"pre_release","to":"closed"}
 {"at":"2026-11-26T16:54:04Z","id":"sbirgov:13022","event":"status","from":"open","to":"closed"}
+{"at":"2026-12-02T02:28:56Z","id":"dsip:DTR27TZ02-NV001","event":"updated","from":"aadb5ecbda9d6b0675deb64dc7bab37a62ef3b25","to":"67fcffffe63760fc27145b126d0ba92100f463a4","fields":["description"]}
