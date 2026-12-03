@@ -1,7 +1,7 @@
 {
   "counts": {
     "by_agency": {
-      "DOD": 158,
+      "DOD": 205,
       "DOE": 26,
       "EPA": 4,
       "HHS": 18,
@@ -10,17 +10,17 @@
     },
     "by_status": {
       "closed": 84,
-      "forecasted": 7,
-      "open": 305,
-      "pre_release": 89
+      "forecasted": 6,
+      "open": 388,
+      "pre_release": 54
     },
-    "total": 485
+    "total": 532
   },
-  "last_run": "2026-12-02T02:28:56Z",
+  "last_run": "2026-12-03T07:20:05Z",
   "last_run_events": {
-    "missing": 0,
-    "new": 0,
-    "status": 0,
+    "missing": 1,
+    "new": 47,
+    "status": 83,
     "updated": 1
   },
   "sources": {
@@ -28,27 +28,27 @@
       "complete": true,
       "error": null,
       "failed": 0,
-      "fetched": 87,
+      "fetched": 134,
       "ok": true,
-      "ran_at": "2026-12-02T02:31:06Z",
-      "records": 87
+      "ran_at": "2026-12-03T07:20:05Z",
+      "records": 134
     },
     "grants_gov": {
       "complete": true,
       "error": null,
       "failed": 0,
-      "fetched": 11,
+      "fetched": 10,
       "ok": true,
-      "ran_at": "2026-12-02T02:31:26Z",
-      "records": 11
+      "ran_at": "2026-12-03T07:20:35Z",
+      "records": 10
     },
     "sbir_gov": {
-      "complete": true,
-      "error": null,
+      "complete": false,
+      "error": "listing returned no topics",
       "failed": 0,
-      "fetched": 386,
-      "ok": true,
-      "ran_at": "2026-12-02T02:28:56Z",
+      "fetched": 0,
+      "ok": false,
+      "ran_at": "2026-12-03T07:20:05Z",
       "records": 386
     }
   }
