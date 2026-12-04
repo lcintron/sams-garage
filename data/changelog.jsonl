@@ -1381,3 +1381,8 @@
 {"at":"2026-12-03T07:20:05Z","id":"grants:362576","event":"missing","from":"forecasted","to":null}
 {"at":"2026-12-03T07:20:05Z","id":"grants:362577","event":"status","from":"forecasted","to":"open"}
 {"at":"2026-12-03T07:20:05Z","id":"grants:362577","event":"updated","from":"bc3a65db45471aab40a5edc9434d5669ea704f14","to":"443a0cb97456326d3018fda519c4d116ce013d9b","fields":["release_date","open_date","close_date","description"]}
+{"at":"2026-12-04T14:50:59Z","id":"dsip:ARM27BX03-NV003","event":"updated","from":"efb308327af1e556a8714397150f6994481993b6","to":"910b68bd649843f40e15f0fa8550ec3bb31baa61","fields":["description"]}
+{"at":"2026-12-04T14:50:59Z","id":"dsip:ARM27TX03-NV001","event":"updated","from":"efb308327af1e556a8714397150f6994481993b6","to":"910b68bd649843f40e15f0fa8550ec3bb31baa61","fields":["description"]}
+{"at":"2026-12-04T14:50:59Z","id":"dsip:DON27BZ02-NV008","event":"updated","from":"c80005d6561d1a38a4421f5d5957620690dd6e2c","to":"a4b66464d2fd2441f1eaecce8d0306115868ae9e","fields":["description"]}
+{"at":"2026-12-04T14:50:59Z","id":"grants:362576","event":"status","from":"forecasted","to":"open"}
+{"at":"2026-12-04T14:50:59Z","id":"grants:362576","event":"updated","from":"ec702a18fcf37487452693f1242444e36ffe8e4f","to":"9b045db7978aa951c5bd49f54156026c480aa182","fields":["release_date","open_date","close_date","description"]}
