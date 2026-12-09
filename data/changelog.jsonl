@@ -1404,3 +1404,4 @@
 {"at":"2026-12-08T18:25:50Z","id":"sbirgov:13203","event":"new","from":null,"to":"open"}
 {"at":"2026-12-08T18:25:50Z","id":"sbirgov:13204","event":"new","from":null,"to":"open"}
 {"at":"2026-12-08T18:25:50Z","id":"sbirgov:13205","event":"new","from":null,"to":"open"}
+{"at":"2026-12-09T20:58:18Z","id":"dsip:OSW27BZ03-DP006","event":"updated","from":"b643cbdb6c2375c32797a255dff44bc38647b308","to":"f3fafb24784e644e8b4eb8aa53fc9f342f1cfc52","fields":["description"]}
