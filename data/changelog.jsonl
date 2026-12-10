@@ -1405,3 +1405,5 @@
 {"at":"2026-12-08T18:25:50Z","id":"sbirgov:13204","event":"new","from":null,"to":"open"}
 {"at":"2026-12-08T18:25:50Z","id":"sbirgov:13205","event":"new","from":null,"to":"open"}
 {"at":"2026-12-09T20:58:18Z","id":"dsip:OSW27BZ03-DP006","event":"updated","from":"b643cbdb6c2375c32797a255dff44bc38647b308","to":"f3fafb24784e644e8b4eb8aa53fc9f342f1cfc52","fields":["description"]}
+{"at":"2026-12-10T22:43:15Z","id":"grants:362576","event":"updated","from":"9b045db7978aa951c5bd49f54156026c480aa182","to":"f826c61aa12e4f9c6af1dc5c7f1b463a14a8b330","fields":["release_date","open_date","close_date"]}
+{"at":"2026-12-10T22:43:15Z","id":"grants:362577","event":"updated","from":"443a0cb97456326d3018fda519c4d116ce013d9b","to":"6d3bb270fcd61873957959df010034b7c6440fa5","fields":["release_date","open_date","close_date"]}
