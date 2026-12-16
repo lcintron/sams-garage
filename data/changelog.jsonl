@@ -1436,3 +1436,6 @@
 {"at":"2026-12-16T02:19:24Z","id":"sbirgov:13187","event":"missing","from":"open","to":null}
 {"at":"2026-12-16T02:19:24Z","id":"sbirgov:13188","event":"missing","from":"open","to":null}
 {"at":"2026-12-16T02:19:24Z","id":"sbirgov:13189","event":"missing","from":"open","to":null}
+{"at":"2026-12-16T17:14:11Z","id":"dsip:OSW27BZ02-DV003","event":"updated","from":"e4ee6fcb3820f050ab795c3f913f8325d999d848","to":"372a2e77c24ff15efd8018716e68984c5b32b0de","fields":["qa_close_date"]}
+{"at":"2026-12-16T17:14:11Z","id":"dsip:OSW27BZ02-DV005","event":"updated","from":"160c343ebc23200b85e3dfe08d7369c67b4250c1","to":"8fdeb53232e2b3f386164040ca8d0b4f5e3e9876","fields":["qa_close_date"]}
+{"at":"2026-12-16T17:14:11Z","id":"dsip:OSW27BZ03-DP006","event":"updated","from":"f3fafb24784e644e8b4eb8aa53fc9f342f1cfc52","to":"bdc3fa644438f78209bb6896f4a47a56452fde77","fields":["description"]}
