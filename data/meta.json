@@ -18,7 +18,7 @@
     },
     "total": 553
   },
-  "last_run": "2026-12-18T12:45:22Z",
+  "last_run": "2026-12-19T12:06:54Z",
   "last_run_events": {
     "missing": 0,
     "new": 0,
@@ -32,7 +32,7 @@
       "failed": 0,
       "fetched": 134,
       "ok": true,
-      "ran_at": "2026-12-18T12:47:55Z",
+      "ran_at": "2026-12-19T12:08:46Z",
       "records": 134
     },
     "grants_gov": {
@@ -41,7 +41,7 @@
       "failed": 0,
       "fetched": 12,
       "ok": true,
-      "ran_at": "2026-12-18T12:48:26Z",
+      "ran_at": "2026-12-19T12:09:16Z",
       "records": 12
     },
     "sbir_gov": {
@@ -50,7 +50,7 @@
       "failed": 0,
       "fetched": 383,
       "ok": true,
-      "ran_at": "2026-12-18T12:45:22Z",
+      "ran_at": "2026-12-19T12:06:54Z",
       "records": 383
     }
   }
