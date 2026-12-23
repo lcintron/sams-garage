@@ -13,17 +13,17 @@
     "by_status": {
       "closed": 109,
       "forecasted": 5,
-      "open": 385,
-      "pre_release": 54
+      "open": 384,
+      "pre_release": 55
     },
     "total": 553
   },
-  "last_run": "2026-12-22T14:00:01Z",
+  "last_run": "2026-12-23T13:48:59Z",
   "last_run_events": {
     "missing": 0,
     "new": 0,
-    "status": 0,
-    "updated": 0
+    "status": 1,
+    "updated": 3
   },
   "sources": {
     "dod_dsip": {
@@ -32,7 +32,7 @@
       "failed": 0,
       "fetched": 134,
       "ok": true,
-      "ran_at": "2026-12-22T14:02:58Z",
+      "ran_at": "2026-12-23T13:50:57Z",
       "records": 134
     },
     "grants_gov": {
@@ -41,7 +41,7 @@
       "failed": 0,
       "fetched": 12,
       "ok": true,
-      "ran_at": "2026-12-22T14:03:27Z",
+      "ran_at": "2026-12-23T13:51:26Z",
       "records": 12
     },
     "sbir_gov": {
@@ -50,7 +50,7 @@
       "failed": 0,
       "fetched": 383,
       "ok": true,
-      "ran_at": "2026-12-22T14:00:01Z",
+      "ran_at": "2026-12-23T13:48:59Z",
       "records": 383
     }
   }

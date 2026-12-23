@@ -1464,3 +1464,7 @@
 {"at":"2026-12-17T13:04:19Z","id":"sbirgov:13187","event":"status","from":"open","to":"closed"}
 {"at":"2026-12-17T13:04:19Z","id":"sbirgov:13188","event":"status","from":"open","to":"closed"}
 {"at":"2026-12-17T13:04:19Z","id":"sbirgov:13189","event":"status","from":"open","to":"closed"}
+{"at":"2026-12-23T13:48:59Z","id":"dsip:ARM26BX03-DP007","event":"updated","from":"aa65624e06fcf4e6636af328340e933115f7e4d0","to":"18c32751e67ba888f567bdf241853aa6d1766b89","fields":["open_date","close_date"]}
+{"at":"2026-12-23T13:48:59Z","id":"dsip:ARM26BX04-DV010","event":"status","from":"open","to":"pre_release"}
+{"at":"2026-12-23T13:48:59Z","id":"dsip:ARM26BX04-DV010","event":"updated","from":"875555abcb9923b6ab04a25bece8372d002590f5","to":"e3f085d7767e7c3d50ac3b78d5e0e327e232f9fe","fields":["open_date","close_date"]}
+{"at":"2026-12-23T13:48:59Z","id":"dsip:OSW27BZ03-DP006","event":"updated","from":"bdc3fa644438f78209bb6896f4a47a56452fde77","to":"74db2aa76858b0a81919f9fa42cffc9c55c9b87a","fields":["description"]}
