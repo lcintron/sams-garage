@@ -1468,3 +1468,4 @@
 {"at":"2026-12-23T13:48:59Z","id":"dsip:ARM26BX04-DV010","event":"status","from":"open","to":"pre_release"}
 {"at":"2026-12-23T13:48:59Z","id":"dsip:ARM26BX04-DV010","event":"updated","from":"875555abcb9923b6ab04a25bece8372d002590f5","to":"e3f085d7767e7c3d50ac3b78d5e0e327e232f9fe","fields":["open_date","close_date"]}
 {"at":"2026-12-23T13:48:59Z","id":"dsip:OSW27BZ03-DP006","event":"updated","from":"bdc3fa644438f78209bb6896f4a47a56452fde77","to":"74db2aa76858b0a81919f9fa42cffc9c55c9b87a","fields":["description"]}
+{"at":"2026-12-29T15:00:00Z","id":"dsip:OSW27BZ03-DP006","event":"updated","from":"74db2aa76858b0a81919f9fa42cffc9c55c9b87a","to":"209925cf1c9fe5f4e7536bafaba18848b1ac2ce1","fields":["description"]}
